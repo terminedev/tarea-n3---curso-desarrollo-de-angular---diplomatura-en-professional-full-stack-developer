@@ -1,0 +1,30 @@
+<h2>Lista de Productos:</h2>
+
+@if (isLoading()) {
+<p>Cargando productos...</p>
+
+} @else if (products().length > 0) {
+<ul>
+    @for (product of products(); track product.id) {
+    <hr />
+    <li>
+        <p>{{product.category}}</p>
+        <img [src]="product.image" [alt]="product.title">
+        <p>{{product.title}}</p>
+        <p>{{product.description}}</p>
+        <p>{{product.price | currency:'EUR':'symbol':'1.2-2'}}</p>
+        <p>{{dateNow | date:'yyyy-mm-dd'}}</p>
+
+        <p>¡Descuento de la semana! 15%</p>
+        <p>{{product.price | discount: 15 | currency:'EUR':'symbol':'1.2-2'}}</p>
+
+        <button (click)="removeProduct(product.id)">
+            Eliminar Producto
+        </button>
+    </li>
+    }
+</ul>
+
+} @else {
+<p>No hay productos en la lista</p>
+}

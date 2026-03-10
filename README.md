@@ -1,59 +1,68 @@
-# GestionYVisualizacionDeDatosConPipes
+# 📇 Angular intermedio. Servicios - Gestión y visualización de datos con pipes.
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.4.
+Este proyecto fue realizado con la finalidad de cumplir con la **Tarea N.º 3** del curso *Desarrollo de Angular*, perteneciente a la **Diplomatura en Professional Full-Stack Developer (UTN 2026)**.
 
-## Development server
+El objetivo principal es poner en práctica:
+- Aplicar el concepto de servicio en Angular para manejar datos desde una API 
+(simulada o real).
+- Utilizar **pipes** estándar y personalizados para transformar información antes de 
+presentarla.
 
-To start a local development server, run:
 
+## 📸 Funcionamiento del formulario:
+![productos-cargados](public/screenshots/productos-cargados.png)
+![pipes](public/screenshots/pipes.png)
+
+
+## 🚀 Instrucciones de Instalación
+
+Sigue estos pasos para clonar y ejecutar el proyecto en tu entorno local:
+
+### 1. Clonar el repositorio
 ```bash
-ng serve
+git clone https://github.com/terminedev/tarea-n3---curso-desarrollo-de-angular---diplomatura-en-professional-full-stack-developer
+
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 2. Ingresar a la carpeta del proyecto
 
 ```bash
-ng generate component component-name
+cd tarea-n3---curso-desarrollo-de-angular---diplomatura-en-professional-full-stack-developer
+
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### 3. Instalar dependenciasInstala las librerías necesarias listadas en el `package.json`:
 
 ```bash
-ng generate --help
+npm install
+
 ```
 
-## Building
-
-To build the project run:
+### 4. Ejecutar el proyectoLevanta el servidor de desarrollo local:
 
 ```bash
-ng build
+npm start
+
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### 5. Ver el resultadoAbre tu navegador en la dirección que indique la terminal (usualmente es la siguiente, pero puede variar):
 
-## Running unit tests
+> http://localhost:4200
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+---
 
-```bash
-ng test
-```
 
-## Running end-to-end tests
+## 🛠️ Tecnologías utilizadas
+* **Angular** (Componentes basados en clases y decoradores @Component)
+* **TypeScript** (Superset de JavaScript para un desarrollo robusto)
+* **CSS** (Estilos personalizados y preprocesamiento)
+* **Angular CLI** (Entorno de desarrollo y construcción)
 
-For end-to-end (e2e) testing, run:
+* **Servicios (Inyección de Dependencias)** (Desacoplamiento de la lógica de negocio y gestión de datos, facilitando el mantenimiento y la comunicación entre componentes.)
+* **Pipes** (Transformación de datos en la vista de forma declarativa, optimizando la presentación de información sin alterar la lógica del componente.)
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 👤 Créditos del autor
+* **Gastón Términe** | 2026
+* [Perfil de GitHub](https://github.com/terminedev)
+* *Curso Desarrollo de Angular, Diplomatura en Professional Full-Stack Developer (UTN 2026)*
+* Módulo 1 - Unidad 3
